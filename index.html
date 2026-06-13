@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>MALY WATER – Pure by Nature, Trusted by Every Family | Pakistan's Premium Bottled Water</title>
+<meta name="description" content="MALY WATER by Maly Beverages (Pvt) Ltd – Pakistan's premium natural mineral and bottled drinking water. Pure, safe, and trusted by homes, offices, hotels, and distributors nationwide."/>
+<meta name="keywords" content="MALY Water, bottled water Pakistan, mineral water, drinking water, water distributor Pakistan, Maly Beverages"/>
+<meta property="og:title" content="MALY WATER – Pure by Nature, Trusted by Every Family"/>
+<meta property="og:description" content="Pakistan's premium natural mineral water brand. International quality, trusted nationwide."/>
+<meta property="og:type" content="website"/>
+<meta name="theme-color" content="#003D7A"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{
+  --blue:#003D7A;
+  --aqua:#00B4D8;
+  --aqua-light:#48CAE4;
+  --white:#FFFFFF;
+  --silver:#D9D9D9;
+  --dark:#0A1628;
+  --mid:#1A2E4A;
+  --text:#334155;
+  --text-light:#64748B;
+  --glass:rgba(255,255,255,0.08);
+  --glass-border:rgba(255,255,255,0.15);
+  --r:1.2rem;
+  --r-lg:2rem;
+  --transition:0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:var(--text);overflow-x:hidden}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:var(--aqua);border-radius:3px}
+
+/* ── UTILITY ── */
+.container{max-width:1280px;margin:0 auto;padding:0 2rem}
+.section{padding:7rem 0}
+.section-sm{padding:4rem 0}
+.flex{display:flex}
+.grid{display:grid}
+.items-center{align-items:center}
+.gap-2{gap:.5rem}
+.gap-4{gap:1rem}
+.gap-6{gap:1.5rem}
+.gap-8{gap:2rem}
+.gap-12{gap:3rem}
+.text-center{text-align:center}
+.hidden{display:none}
+
+/* ── TYPE ── */
+.display{font-family:'Playfair Display',serif;font-weight:800;line-height:1.05;letter-spacing:-0.02em}
+.eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua)}
+h1.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,7vw,5.5rem);font-weight:800;line-height:1.05;color:#fff}
+h2.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:800;line-height:1.1;color:var(--blue)}
+h2.section-title.white{color:#fff}
+.section-sub{font-size:1.1rem;color:var(--text-light);line-height:1.7;max-width:600px}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 2rem;border-radius:50px;font-weight:600;font-size:.9rem;cursor:pointer;text-decoration:none;transition:var(--transition);border:none;outline:none}
+.btn-primary{background:linear-gradient(135deg,var(--aqua),#0096c7);color:#fff;box-shadow:0 8px 32px rgba(0,180,216,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 48px rgba(0,180,216,.5)}
+.btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 24px rgba(0,61,122,.3)}
+.btn-blue:hover{transform:translateY(-2px);background:#004d9a}
+.btn-sm{padding:.6rem 1.4rem;font-size:.82rem}
+
+/* ── NAV ── */
+#navbar{position:fixed;top:0;left:0;right:0;z-index:1000;transition:var(--transition)}
+#navbar.scrolled{background:rgba(0,18,45,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 8px 40px rgba(0,0,0,.3)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 2rem;max-width:1280px;margin:0 auto}
+.nav-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.nav-logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--aqua),var(--blue));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:900;color:#fff;letter-spacing:-.03em}
+.nav-logo-text{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff;letter-spacing:.04em}
+.nav-logo-sub{font-size:.62rem;color:rgba(255,255,255,.5);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:-.1rem}
+.nav-links{display:flex;align-items:center;gap:.25rem}
+.nav-links a{color:rgba(255,255,255,.8);text-decoration:none;font-size:.85rem;font-weight:500;padding:.5rem .85rem;border-radius:8px;transition:var(--transition);letter-spacing:.01em}
+.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,.1)}
+.nav-cta{display:flex;align-items:center;gap:.75rem}
+.nav-mobile-btn{display:none;background:none;border:none;cursor:pointer;padding:.4rem}
+.nav-mobile-btn span{display:block;width:24px;height:2px;background:#fff;margin:5px 0;transition:var(--transition);border-radius:2px}
+
+/* ── MOBILE MENU ── */
+.mobile-menu{position:fixed;inset:0;background:rgba(0,18,45,0.97);backdrop-filter:blur(20px);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transform:translateX(100%);transition:var(--transition)}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{color:#fff;font-size:1.5rem;font-weight:600;text-decoration:none;font-family:'Playfair Display',serif;transition:var(--transition)}
+.mobile-menu a:hover{color:var(--aqua)}
+.mobile-close{position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+
+/* ── HERO ── */
+#hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:var(--dark)}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#00122D 0%,#003D7A 45%,#005B9A 70%,#003D7A 100%);z-index:0}
+.hero-particles{position:absolute;inset:0;z-index:1}
+.hero-glow{position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(0,180,216,.35) 0%,transparent 70%);top:50%;left:55%;transform:translate(-50%,-50%);z-index:1;animation:glowPulse 4s ease-in-out infinite}
+@keyframes glowPulse{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}}
+.hero-content{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;width:100%;max-width:1280px;margin:0 auto;padding:0 2rem;padding-top:6rem}
+.hero-text .eyebrow{margin-bottom:1.2rem}
+.hero-text h1{margin-bottom:1.5rem}
+.hero-tagline{font-size:1.1rem;color:rgba(255,255,255,.75);line-height:1.7;margin-bottom:2.5rem;max-width:480px}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:2rem;margin-top:3rem;flex-wrap:wrap}
+.hero-stat .num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:800;color:var(--aqua-light);line-height:1}
+.hero-stat .label{font-size:.72rem;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.1em;margin-top:.2rem}
+.hero-bottle{position:relative;display:flex;align-items:center;justify-content:center}
+.bottle-visual{position:relative;width:280px;height:520px;margin:0 auto}
+.bottle-svg-wrap{width:100%;height:100%;animation:bottleFloat 6s ease-in-out infinite}
+@keyframes bottleFloat{0%,100%{transform:translateY(0) rotate(0deg)}33%{transform:translateY(-18px) rotate(1.5deg)}66%{transform:translateY(-8px) rotate(-1deg)}}
+.bottle-glow-ring{position:absolute;bottom:-30px;left:50%;transform:translateX(-50%);width:140px;height:30px;background:radial-gradient(ellipse,rgba(0,180,216,.6) 0%,transparent 70%);border-radius:50%;animation:ringPulse 3s ease-in-out infinite}
+@keyframes ringPulse{0%,100%{opacity:.5;transform:translateX(-50%) scaleX(1)}50%{opacity:1;transform:translateX(-50%) scaleX(1.2)}}
+.ripple-ring{position:absolute;border-radius:50%;border:1px solid rgba(0,180,216,.3);animation:rippleOut 3s ease-out infinite}
+.ripple-ring:nth-child(1){width:200px;height:200px;bottom:-10px;left:50%;transform:translateX(-50%);animation-delay:0s}
+.ripple-ring:nth-child(2){width:280px;height:280px;bottom:-50px;left:50%;transform:translateX(-50%);animation-delay:.8s}
+.ripple-ring:nth-child(3){width:360px;height:360px;bottom:-90px;left:50%;transform:translateX(-50%);animation-delay:1.6s}
+@keyframes rippleOut{0%{opacity:.6;transform:translateX(-50%) scale(.6)}100%{opacity:0;transform:translateX(-50%) scale(1)}}
+
+/* ── PARTICLE CANVAS ── */
+#particleCanvas{position:absolute;inset:0;z-index:1;pointer-events:none}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:linear-gradient(90deg,var(--blue),#005B9A);padding:1.2rem 0;overflow:hidden}
+.trust-track{display:flex;gap:3rem;align-items:center;animation:scrollTrack 25s linear infinite;white-space:nowrap}
+.trust-item{display:flex;align-items:center;gap:.6rem;color:rgba(255,255,255,.75);font-size:.8rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;flex-shrink:0}
+.trust-dot{width:6px;height:6px;background:var(--aqua);border-radius:50%}
+@keyframes scrollTrack{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ── ABOUT INTRO ── */
+.about-intro{background:#fff}
+.about-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-visual{position:relative}
+.about-card{background:linear-gradient(135deg,var(--dark),var(--mid));border-radius:var(--r-lg);padding:3rem;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;position:relative}
+.about-card::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='80' fill='none' stroke='rgba(0,180,216,0.15)' stroke-width='1'/%3E%3Ccircle cx='100' cy='100' r='55' fill='none' stroke='rgba(0,180,216,0.1)' stroke-width='1'/%3E%3C/svg%3E") center/cover no-repeat;z-index:0}
+.about-card-content{position:relative;z-index:1}
+.about-card-accent{position:absolute;top:2rem;right:2rem;width:80px;height:80px;background:radial-gradient(circle,rgba(0,180,216,.4),transparent);border-radius:50%}
+.water-drop-large{font-size:6rem;text-align:center;margin-bottom:1rem;animation:dropFloat 4s ease-in-out infinite}
+@keyframes dropFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.about-stat-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--glass);border:1px solid var(--glass-border);backdrop-filter:blur(10px);border-radius:50px;padding:.5rem 1rem;color:#fff;font-size:.8rem;margin-bottom:1rem}
+.about-text .eyebrow{margin-bottom:1rem}
+.about-text h2{margin-bottom:1.5rem}
+.about-text p{line-height:1.8;color:var(--text-light);margin-bottom:1.2rem}
+.about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.pillar{background:#F8FAFC;border-radius:var(--r);padding:1.2rem;border-left:3px solid var(--aqua)}
+.pillar-icon{font-size:1.4rem;margin-bottom:.4rem}
+.pillar-title{font-weight:700;font-size:.85rem;color:var(--blue)}
+.pillar-desc{font-size:.78rem;color:var(--text-light);margin-top:.2rem;line-height:1.5}
+
+/* ── WHY CHOOSE ── */
+.why-section{background:linear-gradient(180deg,#F0F7FF 0%,#E8F4FD 100%)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem}
+.why-card{background:#fff;border-radius:var(--r-lg);padding:2.2rem;border:1px solid rgba(0,61,122,.08);transition:var(--transition);position:relative;overflow:hidden}
+.why-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--aqua),var(--blue));transform:scaleX(0);transition:var(--transition)}
+.why-card:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(0,61,122,.12)}
+.why-card:hover::after{transform:scaleX(1)}
+.why-icon{width:56px;height:56px;background:linear-gradient(135deg,rgba(0,180,216,.12),rgba(0,61,122,.08));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.4rem}
+.why-card h3{font-weight:700;color:var(--blue);margin-bottom:.6rem;font-size:1rem}
+.why-card p{font-size:.85rem;color:var(--text-light);line-height:1.65}
+
+/* ── PRODUCTS ── */
+.products-section{background:#fff}
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:4rem}
+.product-card{background:#fff;border-radius:var(--r-lg);border:1px solid rgba(0,61,122,.1);overflow:hidden;transition:var(--transition);position:relative;cursor:pointer}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 32px 80px rgba(0,61,122,.15)}
+.product-img{background:linear-gradient(160deg,#E8F4FD,#C8E6F5);height:260px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.product-img svg{filter:drop-shadow(0 20px 40px rgba(0,61,122,.25));transition:var(--transition)}
+.product-card:hover .product-img svg{transform:translateY(-8px) scale(1.05)}
+.product-badge{position:absolute;top:1rem;right:1rem;background:linear-gradient(135deg,var(--aqua),var(--blue));color:#fff;font-size:.65rem;font-weight:700;padding:.3rem .7rem;border-radius:50px;text-transform:uppercase;letter-spacing:.08em}
+.product-body{padding:1.8rem}
+.product-name{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--blue);margin-bottom:.3rem}
+.product-sub{font-size:.78rem;color:var(--text-light);margin-bottom:1rem}
+.product-specs{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.spec-tag{background:#F0F7FF;color:var(--blue);font-size:.7rem;font-weight:600;padding:.3rem .7rem;border-radius:50px;letter-spacing:.04em}
+
+/* ── PROCESS ── */
+.process-section{background:linear-gradient(160deg,var(--dark) 0%,var(--mid) 100%);position:relative;overflow:hidden}
+.process-section::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(0,180,216,.12),transparent);top:-200px;right:-200px}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:4rem;position:relative}
+.process-grid::before{content:'';position:absolute;top:2.5rem;left:12%;right:12%;height:1px;background:linear-gradient(90deg,transparent,var(--aqua),transparent);z-index:0}
+.process-step{text-align:center;position:relative;z-index:1}
+.step-num{width:64px;height:64px;background:linear-gradient(135deg,var(--aqua),var(--blue));border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:800;color:#fff;margin:0 auto 1.5rem;box-shadow:0 8px 32px rgba(0,180,216,.4)}
+.process-step h3{color:#fff;font-weight:700;margin-bottom:.6rem;font-size:.95rem}
+.process-step p{color:rgba(255,255,255,.55);font-size:.8rem;line-height:1.6}
+
+/* ── CERTIFICATIONS ── */
+.cert-section{background:#F8FAFC}
+.cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
+.cert-card{background:#fff;border-radius:var(--r);padding:2rem;text-align:center;border:1px solid rgba(0,61,122,.08);transition:var(--transition)}
+.cert-card:hover{border-color:var(--aqua);box-shadow:0 12px 40px rgba(0,180,216,.12)}
+.cert-icon{font-size:2.5rem;margin-bottom:1rem}
+.cert-card h3{font-weight:700;color:var(--blue);font-size:.9rem;margin-bottom:.4rem}
+.cert-card p{font-size:.75rem;color:var(--text-light);line-height:1.5}
+.cert-badge{display:inline-block;margin-top:.8rem;background:linear-gradient(135deg,rgba(0,180,216,.1),rgba(0,61,122,.08));color:var(--blue);font-size:.65rem;font-weight:700;padding:.2rem .6rem;border-radius:50px;text-transform:uppercase;letter-spacing:.08em}
+
+/* ── STATS COUNTER ── */
+.stats-section{background:linear-gradient(135deg,var(--blue),#005B9A);padding:5rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat-item .count{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:800;color:#fff;line-height:1}
+.stat-item .unit{color:var(--aqua-light);font-size:1.5rem}
+.stat-item .stat-label{color:rgba(255,255,255,.6);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-top:.5rem}
+
+/* ── TESTIMONIALS ── */
+.testi-section{background:#fff}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:4rem}
+.testi-card{background:linear-gradient(135deg,#F0F7FF,#E8F4FD);border-radius:var(--r-lg);padding:2rem;border-left:4px solid var(--aqua);position:relative}
+.testi-quote{font-size:3rem;color:var(--aqua);line-height:.8;margin-bottom:.8rem;font-family:'Playfair Display',serif;opacity:.4}
+.testi-text{font-size:.9rem;line-height:1.7;color:var(--text);margin-bottom:1.5rem;font-style:italic}
+.testi-author{display:flex;align-items:center;gap.8rem;gap:.8rem}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--aqua),var(--blue));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.9rem}
+.testi-name{font-weight:700;font-size:.85rem;color:var(--blue)}
+.testi-role{font-size:.72rem;color:var(--text-light)}
+.testi-stars{color:#F59E0B;font-size:.8rem;margin-top:.2rem}
+
+/* ── DISTRIBUTOR ── */
+.dist-section{background:linear-gradient(160deg,var(--dark),var(--mid));position:relative;overflow:hidden}
+.dist-content{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.dist-text h2{color:#fff;margin-bottom:1rem}
+.dist-text p{color:rgba(255,255,255,.65);line-height:1.8;margin-bottom:2rem}
+.dist-benefits{display:flex;flex-direction:column;gap:1rem;margin-bottom:2.5rem}
+.dist-benefit{display:flex;align-items:center;gap:.8rem;color:rgba(255,255,255,.8);font-size:.9rem}
+.dist-check{width:22px;height:22px;background:var(--aqua);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.6rem;flex-shrink:0}
+.dist-form{background:rgba(255,255,255,.06);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:2.5rem}
+.form-title{color:#fff;font-weight:700;font-size:1.1rem;margin-bottom:1.5rem}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;color:rgba(255,255,255,.65);font-size:.78rem;font-weight:600;letter-spacing:.05em;margin-bottom:.4rem;text-transform:uppercase}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:.6rem;padding:.85rem 1rem;color:#fff;font-size:.9rem;font-family:inherit;transition:var(--transition);outline:none}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,.35)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--aqua);background:rgba(0,180,216,.08)}
+.form-group select option{background:var(--dark);color:#fff}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+
+/* ── SUSTAINABILITY ── */
+.sustain-section{background:linear-gradient(180deg,#E8F5E9 0%,#F0F7FF 100%)}
+.sustain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:4rem}
+.sustain-card{background:#fff;border-radius:var(--r-lg);padding:2.2rem;text-align:center;border-bottom:3px solid transparent;transition:var(--transition)}
+.sustain-card:hover{border-color:#22C55E;box-shadow:0 16px 48px rgba(34,197,94,.1);transform:translateY(-4px)}
+.sustain-icon{width:70px;height:70px;background:linear-gradient(135deg,#DCFCE7,#BBF7D0);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8rem;margin:0 auto 1.4rem}
+.sustain-card h3{color:#166534;font-weight:700;margin-bottom:.6rem}
+.sustain-card p{font-size:.85rem;color:#4B5563;line-height:1.65}
+
+/* ── GALLERY ── */
+.gallery-section{background:var(--dark)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,200px);gap:1rem;margin-top:3rem}
+.gallery-item{border-radius:var(--r);overflow:hidden;position:relative;cursor:pointer}
+.gallery-item:first-child{grid-column:span 2;grid-row:span 2}
+.gallery-thumb{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:2.5rem;transition:var(--transition);position:relative}
+.gallery-thumb:hover{transform:scale(1.03)}
+.g1{background:linear-gradient(135deg,#003D7A,#005B9A)}
+.g2{background:linear-gradient(135deg,#0077B6,#023E8A)}
+.g3{background:linear-gradient(135deg,#00B4D8,#0096C7)}
+.g4{background:linear-gradient(135deg,#48CAE4,#00B4D8)}
+.g5{background:linear-gradient(135deg,#0096C7,#0077B6)}
+.gallery-overlay{position:absolute;inset:0;background:rgba(0,18,45,.5);display:flex;align-items:center;justify-content:center;opacity:0;transition:var(--transition)}
+.gallery-item:hover .gallery-overlay{opacity:1}
+.gallery-overlay span{color:#fff;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+
+/* ── CONTACT ── */
+.contact-section{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.contact-info h2{margin-bottom:1rem}
+.contact-info p{color:var(--text-light);line-height:1.8;margin-bottom:2.5rem}
+.contact-items{display:flex;flex-direction:column;gap:1.5rem;margin-bottom:2.5rem}
+.contact-item{display:flex;gap:1rem;align-items:flex-start}
+.contact-item-icon{width:48px;height:48px;background:linear-gradient(135deg,rgba(0,180,216,.12),rgba(0,61,122,.08));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.contact-item-text .label{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua);margin-bottom:.2rem}
+.contact-item-text .value{font-weight:600;color:var(--blue);font-size:.95rem}
+.contact-item-text .sub{font-size:.78rem;color:var(--text-light);margin-top:.1rem}
+.social-links{display:flex;gap:.75rem;flex-wrap:wrap}
+.social-btn{display:flex;align-items:center;gap:.5rem;padding:.6rem 1.2rem;border-radius:50px;font-size:.78rem;font-weight:600;text-decoration:none;transition:var(--transition)}
+.social-wa{background:#25D366;color:#fff}
+.social-li{background:#0A66C2;color:#fff}
+.social-fb{background:#1877F2;color:#fff}
+.social-ig{background:linear-gradient(135deg,#E1306C,#833AB4);color:#fff}
+.social-btn:hover{transform:translateY(-2px);opacity:.9}
+.contact-form-wrap{background:linear-gradient(135deg,#F0F7FF,#E8F4FD);border-radius:var(--r-lg);padding:2.5rem}
+.contact-form-wrap h3{font-weight:700;color:var(--blue);margin-bottom:1.5rem;font-size:1.1rem}
+.contact-form-wrap .form-group input,
+.contact-form-wrap .form-group textarea,
+.contact-form-wrap .form-group select{background:#fff;border:1.5px solid rgba(0,61,122,.12);color:var(--text)}
+.contact-form-wrap .form-group input:focus,
+.contact-form-wrap .form-group textarea:focus{border-color:var(--aqua)}
+.contact-form-wrap .form-group label{color:var(--text-light)}
+.contact-form-wrap .form-group input::placeholder,
+.contact-form-wrap .form-group textarea::placeholder{color:#94A3B8}
+
+/* ── MAP ── */
+.map-wrap{border-radius:var(--r-lg);overflow:hidden;height:200px;background:linear-gradient(135deg,#E8F4FD,#D0EAF8);display:flex;align-items:center;justify-content:center;margin-top:1.5rem;border:1px solid rgba(0,61,122,.1)}
+.map-placeholder{text-align:center;color:var(--blue)}
+.map-placeholder .map-icon{font-size:2rem;margin-bottom:.5rem}
+.map-placeholder p{font-size:.8rem;color:var(--text-light)}
+
+/* ── FOOTER ── */
+footer{background:var(--dark);color:#fff;padding:5rem 0 2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:4rem;margin-bottom:4rem}
+.footer-brand .nav-logo{margin-bottom:1.2rem}
+.footer-desc{color:rgba(255,255,255,.5);font-size:.85rem;line-height:1.7;max-width:280px;margin-bottom:1.5rem}
+.footer-certbadges{display:flex;gap.8rem;gap:.6rem;flex-wrap:wrap}
+.fcert{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:.5rem;padding:.35rem .7rem;font-size:.65rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+.footer-col h4{font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:1.2rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.footer-col ul li a{color:rgba(255,255,255,.6);text-decoration:none;font-size:.85rem;transition:var(--transition)}
+.footer-col ul li a:hover{color:var(--aqua)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-bottom p{color:rgba(255,255,255,.35);font-size:.78rem}
+.footer-bottom-links{display:flex;gap:1.5rem}
+.footer-bottom-links a{color:rgba(255,255,255,.35);font-size:.75rem;text-decoration:none;transition:var(--transition)}
+.footer-bottom-links a:hover{color:var(--aqua)}
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float{position:fixed;bottom:2rem;right:2rem;z-index:900;display:flex;flex-direction:column;align-items:flex-end;gap:.5rem}
+.wa-btn{width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(37,211,102,.4);text-decoration:none;transition:var(--transition);animation:waPulse 2.5s ease-in-out infinite}
+.wa-btn:hover{transform:scale(1.1)}
+.wa-btn svg{width:28px;height:28px;fill:#fff}
+@keyframes waPulse{0%,100%{box-shadow:0 8px 32px rgba(37,211,102,.4)}50%{box-shadow:0 8px 48px rgba(37,211,102,.7)}}
+.wa-tooltip{background:rgba(0,18,45,.9);backdrop-filter:blur(10px);color:#fff;font-size:.75rem;font-weight:600;padding:.4rem .9rem;border-radius:50px;opacity:0;transform:translateX(10px);transition:var(--transition);pointer-events:none;white-space:nowrap;border:1px solid rgba(255,255,255,.1)}
+.wa-float:hover .wa-tooltip{opacity:1;transform:translateX(0)}
+
+/* ── PAGE SECTIONS NAV ── */
+.page-nav{background:#fff;border-bottom:1px solid rgba(0,61,122,.08);position:sticky;top:72px;z-index:50;padding:.6rem 0;display:none}
+.page-nav .container{display:flex;gap.5rem;gap:.5rem;overflow-x:auto;scrollbar-width:none}
+.page-nav a{white-space:nowrap;padding:.45rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;color:var(--text-light);text-decoration:none;transition:var(--transition)}
+.page-nav a:hover,.page-nav a.active{background:var(--blue);color:#fff}
+
+/* ── SECTION: ABOUT US FULL ── */
+.about-full{background:#fff}
+.about-full-hero{background:linear-gradient(160deg,var(--dark),var(--mid));padding:8rem 0 5rem;text-align:center}
+.about-full-hero h1{color:#fff;margin-bottom:1rem}
+.about-full-hero p{color:rgba(255,255,255,.65);max-width:600px;margin:0 auto}
+.vision-mission{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:4rem}
+.vm-card{border-radius:var(--r-lg);padding:2.5rem;position:relative;overflow:hidden}
+.vm-card.vision{background:linear-gradient(135deg,var(--blue),#005B9A)}
+.vm-card.mission{background:linear-gradient(135deg,#005B9A,var(--aqua))}
+.vm-card h3{color:#fff;font-family:'Playfair Display',serif;font-size:1.6rem;margin-bottom:1rem}
+.vm-card p{color:rgba(255,255,255,.8);line-height:1.8;font-size:.95rem}
+.vm-icon{position:absolute;top:1.5rem;right:1.5rem;font-size:3rem;opacity:.15}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.value-card{background:#F8FAFC;border-radius:var(--r);padding:1.8rem;border-top:3px solid var(--aqua);transition:var(--transition)}
+.value-card:hover{background:#fff;box-shadow:0 12px 40px rgba(0,61,122,.08)}
+.value-icon{font-size:1.8rem;margin-bottom:.8rem}
+.value-card h4{color:var(--blue);font-weight:700;margin-bottom:.4rem}
+.value-card p{font-size:.82rem;color:var(--text-light);line-height:1.6}
+
+/* ── QUALITY PAGE ── */
+.quality-hero{background:linear-gradient(160deg,var(--dark),var(--mid));padding:8rem 0 5rem;text-align:center}
+.quality-hero h1{color:#fff;margin-bottom:1rem}
+.quality-hero p{color:rgba(255,255,255,.65);max-width:600px;margin:0 auto}
+.process-timeline{position:relative;margin-top:4rem}
+.process-timeline::before{content:'';position:absolute;left:2.5rem;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--aqua),var(--blue))}
+.timeline-item{display:flex;gap:2rem;align-items:flex-start;margin-bottom:3rem;position:relative}
+.timeline-dot{width:48px;height:48px;background:linear-gradient(135deg,var(--aqua),var(--blue));border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;flex-shrink:0;position:relative;z-index:1;box-shadow:0 4px 20px rgba(0,180,216,.4)}
+.timeline-content{background:#fff;border-radius:var(--r);padding:1.5rem;border:1px solid rgba(0,61,122,.08);flex:1;transition:var(--transition)}
+.timeline-content:hover{box-shadow:0 12px 40px rgba(0,61,122,.1)}
+.timeline-content h3{color:var(--blue);font-weight:700;margin-bottom:.5rem}
+.timeline-content p{font-size:.85rem;color:var(--text-light);line-height:1.65}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .hero-content{grid-template-columns:1fr;text-align:center;gap:3rem}
+  .hero-text .section-sub,.hero-tagline{margin:0 auto 2rem}
+  .hero-actions{justify-content:center}
+  .hero-stats{justify-content:center}
+  .hero-bottle{order:-1}
+  .about-intro-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .products-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid::before{display:none}
+  .cert-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:3rem}
+  .testi-grid{grid-template-columns:1fr}
+  .dist-content{grid-template-columns:1fr}
+  .sustain-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:auto}
+  .gallery-item:first-child{grid-column:span 1;grid-row:span 1}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .vision-mission{grid-template-columns:1fr}
+  .values-grid{grid-template-columns:1fr 1fr}
+  .about-pillars{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .section{padding:5rem 0}
+  .nav-links,.nav-cta{display:none}
+  .nav-mobile-btn{display:block}
+  .why-grid{grid-template-columns:1fr}
+  .products-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr}
+  .cert-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .sustain-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .form-row{grid-template-columns:1fr}
+  .about-pillars{grid-template-columns:1fr}
+  .values-grid{grid-template-columns:1fr}
+  .hero-stats{flex-direction:column;align-items:center}
+}
+@media(max-width:480px){
+  .container{padding:0 1.2rem}
+  .cert-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr;gap:2rem}
+  .gallery-grid{grid-template-columns:1fr}
+  .bottle-visual{width:200px;height:370px}
+}
+
+/* ── REVEAL ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.stagger .why-card,.stagger .product-card,.stagger .cert-card,.stagger .testi-card,.stagger .sustain-card,.stagger .value-card{opacity:0;transform:translateY(30px);transition:opacity .5s ease,transform .5s ease}
+.stagger.visible .why-card:nth-child(1),.stagger.visible .product-card:nth-child(1),.stagger.visible .cert-card:nth-child(1),.stagger.visible .testi-card:nth-child(1),.stagger.visible .sustain-card:nth-child(1),.stagger.visible .value-card:nth-child(1){opacity:1;transform:none;transition-delay:.05s}
+.stagger.visible .why-card:nth-child(2),.stagger.visible .product-card:nth-child(2),.stagger.visible .cert-card:nth-child(2),.stagger.visible .testi-card:nth-child(2),.stagger.visible .sustain-card:nth-child(2),.stagger.visible .value-card:nth-child(2){opacity:1;transform:none;transition-delay:.15s}
+.stagger.visible .why-card:nth-child(3),.stagger.visible .product-card:nth-child(3),.stagger.visible .cert-card:nth-child(3),.stagger.visible .testi-card:nth-child(3),.stagger.visible .sustain-card:nth-child(3),.stagger.visible .value-card:nth-child(3){opacity:1;transform:none;transition-delay:.25s}
+.stagger.visible .why-card:nth-child(4),.stagger.visible .product-card:nth-child(4),.stagger.visible .cert-card:nth-child(4),.stagger.visible .value-card:nth-child(4){opacity:1;transform:none;transition-delay:.35s}
+.stagger.visible .why-card:nth-child(5),.stagger.visible .product-card:nth-child(5),.stagger.visible .value-card:nth-child(5){opacity:1;transform:none;transition-delay:.45s}
+.stagger.visible .why-card:nth-child(6),.stagger.visible .product-card:nth-child(6),.stagger.visible .value-card:nth-child(6){opacity:1;transform:none;transition-delay:.55s}
+
+/* ── SECTION LABELS ── */
+.section-header{margin-bottom:1rem}
+.section-header .eyebrow{margin-bottom:.75rem}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:5rem;left:50%;transform:translateX(-50%) translateY(20px);background:linear-gradient(135deg,var(--aqua),var(--blue));color:#fff;padding:.8rem 2rem;border-radius:50px;font-size:.85rem;font-weight:600;z-index:9999;opacity:0;transition:var(--transition);pointer-events:none;box-shadow:0 8px 32px rgba(0,180,216,.4)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ── LOADING SCREEN ── */
+#loader{position:fixed;inset:0;background:var(--dark);z-index:9998;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s ease}
+#loader.done{opacity:0;pointer-events:none}
+.loader-logo{font-family:'Playfair Display',serif;font-size:2rem;font-weight:800;color:#fff;letter-spacing:.1em;margin-bottom:2rem}
+.loader-logo span{color:var(--aqua)}
+.loader-bar-wrap{width:200px;height:2px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}
+.loader-bar{height:100%;background:linear-gradient(90deg,var(--aqua),var(--blue));width:0%;transition:width .05s linear}
+
+/* ── PRODUCT MODAL ── */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:var(--transition);padding:1rem}
+.modal-overlay.open{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:var(--r-lg);width:100%;max-width:640px;overflow:hidden;transform:scale(.9);transition:var(--transition)}
+.modal-overlay.open .modal{transform:scale(1)}
+.modal-header{background:linear-gradient(135deg,var(--blue),#005B9A);padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center}
+.modal-header h3{color:#fff;font-family:'Playfair Display',serif;font-size:1.3rem}
+.modal-close{background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer;transition:var(--transition)}
+.modal-close:hover{color:var(--aqua)}
+.modal-body{padding:2rem}
+.modal-body p{color:var(--text-light);line-height:1.8;margin-bottom:1rem;font-size:.9rem}
+.modal-specs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+.modal-spec{background:#F8FAFC;border-radius:.8rem;padding:1rem;text-align:center}
+.modal-spec .spec-label{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--aqua);margin-bottom:.3rem}
+.modal-spec .spec-value{font-weight:700;color:var(--blue);font-size.95rem;font-size:.95rem}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">MALY <span>WATER</span></div>
+  <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <div class="wa-tooltip">Chat with us on WhatsApp</div>
+  <a href="https://wa.me/923001234567" target="_blank" class="wa-btn" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.566 4.14 1.547 5.875L0 24l6.29-1.518A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.804 9.804 0 01-5.025-1.374l-.362-.214-3.733.901.938-3.636-.238-.374A9.785 9.785 0 012.182 12C2.182 6.591 6.591 2.182 12 2.182c5.409 0 9.818 4.409 9.818 9.818 0 5.409-4.409 9.818-9.818 9.818z"/></svg>
+  </a>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo-icon">MW</div>
+      <div>
+        <span class="nav-logo-text">MALY WATER</span>
+        <span class="nav-logo-sub">Maly Beverages (Pvt) Ltd</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#quality">Quality</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#distributor" class="btn btn-primary btn-sm">Become a Distributor</a>
+    </div>
+    <button class="nav-mobile-btn" id="mobileMenuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#hero" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About Us</a>
+  <a href="#products" onclick="closeMobile()">Products</a>
+  <a href="#quality" onclick="closeMobile()">Quality</a>
+  <a href="#sustainability" onclick="closeMobile()">Sustainability</a>
+  <a href="#gallery" onclick="closeMobile()">Gallery</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="#distributor" onclick="closeMobile()" class="btn btn-primary">Become a Distributor</a>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- HERO -->
+<!-- ══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <canvas id="particleCanvas"></canvas>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <p class="eyebrow">Pakistan's Premium Water Brand</p>
+      <h1 class="hero-title">Pure by Nature,<br><em>Trusted by</em><br>Every Family.</h1>
+      <p class="hero-tagline">MALY WATER delivers nature's finest hydration — sourced from pristine reserves, refined through internationally certified purification, and trusted by families, hotels, offices, and restaurants across Pakistan.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Explore Products</a>
+        <a href="#distributor" class="btn btn-outline">Become a Distributor</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num counter" data-target="500">0</div>
+          <div class="label">Cities Served</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num counter" data-target="1200">0</div>
+          <div class="label">Distribution Points</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num counter" data-target="50">0</div>
+          <div class="label">Institutional Clients</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bottle">
+      <div class="bottle-visual">
+        <div class="ripple-ring"></div>
+        <div class="ripple-ring"></div>
+        <div class="ripple-ring"></div>
+        <div class="bottle-svg-wrap">
+          <!-- Premium Water Bottle SVG -->
+          <svg viewBox="0 0 280 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <defs>
+              <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#E8F4FD;stop-opacity:1"/>
+                <stop offset="30%" style="stop-color:#ffffff;stop-opacity:1"/>
+                <stop offset="60%" style="stop-color:#E8F4FD;stop-opacity:1"/>
+                <stop offset="100%" style="stop-color:#C8E6F5;stop-opacity:1"/>
+              </linearGradient>
+              <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#00B4D8"/>
+                <stop offset="100%" style="stop-color:#003D7A"/>
+              </linearGradient>
+              <linearGradient id="labelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" style="stop-color:#003D7A"/>
+                <stop offset="100%" style="stop-color:#005B9A"/>
+              </linearGradient>
+              <linearGradient id="shineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0"/>
+                <stop offset="40%" style="stop-color:#ffffff;stop-opacity:0.6"/>
+                <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0"/>
+              </linearGradient>
+              <filter id="bottleShadow">
+                <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#003D7A" flood-opacity="0.3"/>
+              </filter>
+              <clipPath id="bottleClip">
+                <path d="M100,60 L80,90 L65,130 L60,180 L58,260 L58,380 L60,440 L70,470 L90,488 L140,492 L190,488 L210,470 L220,440 L222,380 L222,260 L220,180 L215,130 L200,90 L180,60 Z"/>
+              </clipPath>
+            </defs>
+            <!-- Bottle body -->
+            <g filter="url(#bottleShadow)">
+              <path d="M100,60 L80,90 L65,130 L60,180 L58,260 L58,380 L60,440 L70,470 L90,488 L140,492 L190,488 L210,470 L220,440 L222,380 L222,260 L220,180 L215,130 L200,90 L180,60 Z" fill="url(#bottleGrad)" opacity="0.95"/>
+              <!-- Water fill inside -->
+              <rect x="58" y="200" width="164" height="292" fill="#90E0EF" opacity="0.25" clip-path="url(#bottleClip)"/>
+              <!-- Horizontal lines (bottle texture) -->
+              <line x1="60" y1="340" x2="220" y2="340" stroke="rgba(0,180,216,0.15)" stroke-width="1"/>
+              <line x1="60" y1="360" x2="220" y2="360" stroke="rgba(0,180,216,0.1)" stroke-width="1"/>
+              <line x1="60" y1="380" x2="220" y2="380" stroke="rgba(0,180,216,0.1)" stroke-width="1"/>
+              <!-- Label background -->
+              <rect x="62" y="155" width="156" height="175" rx="4" fill="url(#labelGrad)"/>
+              <!-- Label decorative wave -->
+              <path d="M62,245 Q90,235 120,245 Q150,255 180,245 Q200,238 218,245 L218,330 L62,330 Z" fill="rgba(0,180,216,0.2)"/>
+              <!-- Brand name on label -->
+              <text x="140" y="192" text-anchor="middle" font-family="serif" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="4">MALY</text>
+              <text x="140" y="214" text-anchor="middle" font-family="serif" font-size="12" fill="#90E0EF" letter-spacing="8">WATER</text>
+              <line x1="80" y1="220" x2="200" y2="220" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+              <text x="140" y="238" text-anchor="middle" font-family="sans-serif" font-size="7.5" fill="rgba(255,255,255,0.7)" letter-spacing="1.5">NATURAL MINERAL WATER</text>
+              <!-- Wavy line decoration -->
+              <path d="M85,250 Q105,245 125,250 Q145,255 165,250 Q185,245 195,250" fill="none" stroke="rgba(0,180,216,0.5)" stroke-width="1.5"/>
+              <!-- Volume text -->
+              <text x="140" y="300" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="rgba(255,255,255,0.15)">500</text>
+              <text x="140" y="316" text-anchor="middle" font-family="sans-serif" font-size="9" fill="rgba(255,255,255,0.5)" letter-spacing="1">ml</text>
+              <!-- Shine overlay -->
+              <rect x="62" y="155" width="156" height="175" rx="4" fill="url(#shineGrad)" opacity="0.3"/>
+            </g>
+            <!-- Bottle neck -->
+            <path d="M108,20 L105,60 L175,60 L172,20 Z" fill="url(#bottleGrad)" opacity="0.9"/>
+            <!-- Cap -->
+            <rect x="103" y="8" width="74" height="28" rx="8" fill="url(#capGrad)"/>
+            <rect x="108" y="13" width="64" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+            <rect x="108" y="20" width="64" height="2" rx="1" fill="rgba(255,255,255,0.2)"/>
+            <!-- Shine highlight -->
+            <path d="M70,90 L72,320 L80,320 L78,90 Z" fill="rgba(255,255,255,0.25)" rx="4"/>
+            <!-- Reflection -->
+            <ellipse cx="140" cy="495" rx="60" ry="8" fill="rgba(0,180,216,0.2)"/>
+          </svg>
+        </div>
+        <div class="bottle-glow-ring"></div>
+      </div>
+    </div>
+  </div>
+  <!-- Scroll indicator -->
+  <div style="position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);z-index:3;text-align:center;animation:bounce 2s ease-in-out infinite">
+    <div style="color:rgba(255,255,255,.4);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.5rem">Scroll to explore</div>
+    <div style="width:1px;height:40px;background:linear-gradient(180deg,rgba(255,255,255,.3),transparent);margin:0 auto"></div>
+  </div>
+</section>
+<style>@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}</style>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div style="overflow:hidden">
+    <div class="trust-track" id="trustTrack">
+      <div class="trust-item"><span class="trust-dot"></span>PSQCA Certified</div>
+      <div class="trust-item"><span class="trust-dot"></span>ISO 9001:2015</div>
+      <div class="trust-item"><span class="trust-dot"></span>WHO Standards</div>
+      <div class="trust-item"><span class="trust-dot"></span>Pakistan Standards</div>
+      <div class="trust-item"><span class="trust-dot"></span>Zero Impurities Guaranteed</div>
+      <div class="trust-item"><span class="trust-dot"></span>Multi-Stage Purification</div>
+      <div class="trust-item"><span class="trust-dot"></span>Lab Tested Every Batch</div>
+      <div class="trust-item"><span class="trust-dot"></span>Halal Certified</div>
+      <div class="trust-item"><span class="trust-dot"></span>Export-Ready Quality</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="trust-item"><span class="trust-dot"></span>PSQCA Certified</div>
+      <div class="trust-item"><span class="trust-dot"></span>ISO 9001:2015</div>
+      <div class="trust-item"><span class="trust-dot"></span>WHO Standards</div>
+      <div class="trust-item"><span class="trust-dot"></span>Pakistan Standards</div>
+      <div class="trust-item"><span class="trust-dot"></span>Zero Impurities Guaranteed</div>
+      <div class="trust-item"><span class="trust-dot"></span>Multi-Stage Purification</div>
+      <div class="trust-item"><span class="trust-dot"></span>Lab Tested Every Batch</div>
+      <div class="trust-item"><span class="trust-dot"></span>Halal Certified</div>
+      <div class="trust-item"><span class="trust-dot"></span>Export-Ready Quality</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- ABOUT INTRO -->
+<!-- ══════════════════════════════════════ -->
+<section id="about" class="section about-intro">
+  <div class="container">
+    <div class="about-intro-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-card">
+          <div class="about-card-accent"></div>
+          <div class="water-drop-large">💧</div>
+          <div class="about-card-content">
+            <div class="about-stat-pill">✓ Est. in Pakistan's Premium Water Sector</div>
+            <h3 style="color:#fff;font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:.5rem">A Legacy of Purity</h3>
+            <p style="color:rgba(255,255,255,.6);font-size:.85rem;line-height:1.7">From the source to your table — every drop of MALY WATER carries our commitment to quality, transparency, and care for your wellbeing.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <div class="section-header">
+          <p class="eyebrow">About MALY Beverages</p>
+          <h2 class="section-title">Crafted with Purpose,<br>Delivered with Pride</h2>
+        </div>
+        <p>Maly Beverages (Private) Limited is one of Pakistan's emerging leaders in the premium bottled water industry. Built on the foundations of international quality standards, cutting-edge manufacturing, and an unwavering commitment to health and purity, we serve millions of families, businesses, hotels, and institutions across the nation.</p>
+        <p>Our state-of-the-art production facility integrates the latest filtration technology with rigorous quality control processes certified against both national and international benchmarks. Every bottle of MALY WATER represents our promise — that what you drink is safe, pure, and worthy of your complete trust.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">🏭</div>
+            <div class="pillar-title">Modern Facility</div>
+            <div class="pillar-desc">Advanced production infrastructure built to international food safety standards</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🔬</div>
+            <div class="pillar-title">Lab Testing</div>
+            <div class="pillar-desc">Every batch tested for 200+ parameters in our certified in-house laboratory</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🌿</div>
+            <div class="pillar-title">Eco-Conscious</div>
+            <div class="pillar-desc">Recyclable packaging and water conservation practices built into our operations</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🤝</div>
+            <div class="pillar-title">National Reach</div>
+            <div class="pillar-desc">Distribution partners spanning major cities and regions across Pakistan</div>
+          </div>
+        </div>
+        <div style="margin-top:2rem"><a href="#quality" class="btn btn-blue">Our Quality Standards</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- WHY CHOOSE -->
+<!-- ══════════════════════════════════════ -->
+<section class="section why-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="eyebrow">Why MALY WATER</p>
+      <h2 class="section-title">Six Reasons Pakistan<br>Trusts Us</h2>
+    </div>
+    <div class="why-grid stagger">
+      <div class="why-card">
+        <div class="why-icon">💧</div>
+        <h3>Multi-Stage Purification</h3>
+        <p>Our 7-stage purification process — incorporating sediment filtration, RO, UV sterilization, ozone treatment, and mineral balance — guarantees water that is clean at the molecular level.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏅</div>
+        <h3>Internationally Certified</h3>
+        <p>PSQCA, ISO 9001:2015, and WHO-compliant standards govern every stage of our production. We don't just meet local benchmarks — we exceed international ones.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📦</div>
+        <h3>Full Product Range</h3>
+        <p>From 250ml cups for events to 19-litre dispensers for offices, our comprehensive range caters to every consumption need — individual, family, institutional, or commercial.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌐</div>
+        <h3>Distributor Network</h3>
+        <p>A rapidly growing network of trusted distributors and regional dealers ensures timely delivery, cold-chain integrity, and reliable availability wherever you are in Pakistan.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏷️</div>
+        <h3>Private Label Solutions</h3>
+        <p>Hotels, airlines, corporate clients, and event organisers can partner with us for customised private label water — your brand, our quality, zero compromise.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">♻️</div>
+        <h3>Sustainability First</h3>
+        <p>Recyclable PET packaging, water conservation protocols, and energy-efficient production reflect our responsibility to Pakistan's environment and future generations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- PRODUCTS -->
+<!-- ══════════════════════════════════════ -->
+<section id="products" class="section products-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="eyebrow">Our Product Range</p>
+      <h2 class="section-title">Every Size, Every Setting,<br>One Standard of Purity</h2>
+      <p class="section-sub" style="margin:1rem auto 0">From individual servings to bulk dispensers — MALY WATER is designed to meet every hydration need with the same uncompromising quality.</p>
+    </div>
+    <div class="products-grid stagger">
+
+      <!-- 250ml -->
+      <div class="product-card" onclick="openModal('250ml')">
+        <div class="product-img">
+          <svg viewBox="0 0 120 280" width="90" height="240">
+            <defs>
+              <linearGradient id="pg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E8F4FD"/><stop offset="50%" stop-color="#fff"/><stop offset="100%" stop-color="#C8E6F5"/></linearGradient>
+              <linearGradient id="pc1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00B4D8"/><stop offset="100%" stop-color="#003D7A"/></linearGradient>
+            </defs>
+            <path d="M42,28 L35,45 L30,70 L28,110 L28,200 L30,225 L38,238 L60,242 L82,238 L90,225 L92,200 L92,110 L90,70 L85,45 L78,28 Z" fill="url(#pg1)" filter="drop-shadow(0 8px 16px rgba(0,61,122,0.2))"/>
+            <rect x="38" y="65" width="44" height="90" rx="3" fill="#003D7A"/>
+            <text x="60" y="100" text-anchor="middle" font-family="serif" font-size="9" font-weight="800" fill="#fff" letter-spacing="2">MALY</text>
+            <text x="60" y="113" text-anchor="middle" font-family="sans-serif" font-size="5" fill="#90E0EF" letter-spacing="3">WATER</text>
+            <path d="M28,45 L28,20 L92,20 L92,45" fill="url(#pg1)" opacity=".7"/>
+            <rect x="33" y="8" width="54" height="18" rx="6" fill="url(#pc1)"/>
+            <path d="M42,116 Q60,110 78,116 L78,155 L42,155 Z" fill="rgba(0,180,216,0.15)"/>
+          </svg>
+          <div class="product-badge">Best Seller</div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">MALY WATER 250ml</div>
+          <div class="product-sub">Slim Cup — On-the-Go Hydration</div>
+          <div class="product-specs">
+            <span class="spec-tag">250 ml</span>
+            <span class="spec-tag">PET Bottle</span>
+            <span class="spec-tag">24 pcs/carton</span>
+          </div>
+          <a class="btn btn-blue btn-sm" onclick="event.stopPropagation();openModal('250ml')">View Details & Enquire</a>
+        </div>
+      </div>
+
+      <!-- 500ml -->
+      <div class="product-card" onclick="openModal('500ml')">
+        <div class="product-img">
+          <svg viewBox="0 0 140 300" width="100" height="260">
+            <defs>
+              <linearGradient id="pg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E8F4FD"/><stop offset="50%" stop-color="#fff"/><stop offset="100%" stop-color="#C8E6F5"/></linearGradient>
+              <linearGradient id="pc2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00B4D8"/><stop offset="100%" stop-color="#003D7A"/></linearGradient>
+            </defs>
+            <path d="M50,32 L40,55 L33,85 L30,130 L30,220 L33,250 L44,265 L70,270 L96,265 L107,250 L110,220 L110,130 L107,85 L100,55 L90,32 Z" fill="url(#pg2)" filter="drop-shadow(0 10px 20px rgba(0,61,122,0.25))"/>
+            <rect x="34" y="80" width="72" height="105" rx="3" fill="#003D7A"/>
+            <text x="70" y="120" text-anchor="middle" font-family="serif" font-size="12" font-weight="800" fill="#fff" letter-spacing="3">MALY</text>
+            <text x="70" y="137" text-anchor="middle" font-family="sans-serif" font-size="6.5" fill="#90E0EF" letter-spacing="4">WATER</text>
+            <path d="M34,150 Q70,140 106,150 L106,185 L34,185 Z" fill="rgba(0,180,216,0.15)"/>
+            <text x="70" y="170" text-anchor="middle" font-family="sans-serif" font-size="8" fill="rgba(255,255,255,0.5)">500 ml</text>
+            <path d="M50,32 L48,12 L92,12 L90,32 Z" fill="url(#pg2)" opacity=".7"/>
+            <rect x="44" y="4" width="52" height="14" rx="5" fill="url(#pc2)"/>
+          </svg>
+          <div class="product-badge">Most Popular</div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">MALY WATER 500ml</div>
+          <div class="product-sub">Classic — Daily Hydration Essential</div>
+          <div class="product-specs">
+            <span class="spec-tag">500 ml</span>
+            <span class="spec-tag">PET Bottle</span>
+            <span class="spec-tag">24 pcs/carton</span>
+          </div>
+          <a class="btn btn-blue btn-sm" onclick="event.stopPropagation();openModal('500ml')">View Details & Enquire</a>
+        </div>
+      </div>
+
+      <!-- 1.5L -->
+      <div class="product-card" onclick="openModal('1.5L')">
+        <div class="product-img">
+          <svg viewBox="0 0 150 330" width="100" height="270">
+            <defs>
+              <linearGradient id="pg3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#DCEEFB"/><stop offset="50%" stop-color="#fff"/><stop offset="100%" stop-color="#C0DEEF"/></linearGradient>
+              <linearGradient id="pc3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0096C7"/><stop offset="100%" stop-color="#003D7A"/></linearGradient>
+            </defs>
+            <path d="M55,36 L43,62 L35,98 L32,148 L32,248 L35,280 L48,298 L75,304 L102,298 L115,280 L118,248 L118,148 L115,98 L107,62 L95,36 Z" fill="url(#pg3)" filter="drop-shadow(0 12px 24px rgba(0,61,122,0.25))"/>
+            <rect x="36" y="90" width="78" height="120" rx="3" fill="#003D7A"/>
+            <text x="75" y="132" text-anchor="middle" font-family="serif" font-size="13" font-weight="800" fill="#fff" letter-spacing="3">MALY</text>
+            <text x="75" y="150" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#90E0EF" letter-spacing="4">WATER</text>
+            <path d="M36,165 Q75,155 114,165 L114,210 L36,210 Z" fill="rgba(0,180,216,0.12)"/>
+            <text x="75" y="185" text-anchor="middle" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.5)">1.5 L</text>
+            <path d="M55,36 L53,14 L97,14 L95,36 Z" fill="url(#pg3)" opacity=".7"/>
+            <rect x="48" y="5" width="54" height="15" rx="6" fill="url(#pc3)"/>
+          </svg>
+        </div>
+        <div class="product-body">
+          <div class="product-name">MALY WATER 1.5 Litre</div>
+          <div class="product-sub">Family Size — Home & Table Use</div>
+          <div class="product-specs">
+            <span class="spec-tag">1.5 L</span>
+            <span class="spec-tag">PET Bottle</span>
+            <span class="spec-tag">12 pcs/carton</span>
+          </div>
+          <a class="btn btn-blue btn-sm" onclick="event.stopPropagation();openModal('1.5L')">View Details & Enquire</a>
+        </div>
+      </div>
+
+      <!-- 6L -->
+      <div class="product-card" onclick="openModal('6L')">
+        <div class="product-img" style="background:linear-gradient(160deg,#E0F0FA,#C8E6F5)">
+          <svg viewBox="0 0 200 280" width="130" height="220">
+            <defs>
+              <linearGradient id="pg4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D0E8F5"/><stop offset="50%" stop-color="#EFF8FF"/><stop offset="100%" stop-color="#C0DEEF"/></linearGradient>
+              <linearGradient id="pc4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00B4D8"/><stop offset="100%" stop-color="#005B9A"/></linearGradient>
+            </defs>
+            <!-- Handle -->
+            <path d="M130,60 Q165,60 165,90 Q165,120 130,120" fill="none" stroke="url(#pg4)" stroke-width="10" stroke-linecap="round"/>
+            <!-- Body -->
+            <rect x="30" y="40" width="120" height="220" rx="20" fill="url(#pg4)" filter="drop-shadow(0 10px 20px rgba(0,61,122,0.2))"/>
+            <!-- Label -->
+            <rect x="36" y="80" width="108" height="130" rx="5" fill="#003D7A"/>
+            <text x="90" y="125" text-anchor="middle" font-family="serif" font-size="16" font-weight="800" fill="#fff" letter-spacing="3">MALY</text>
+            <text x="90" y="145" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#90E0EF" letter-spacing="5">WATER</text>
+            <text x="90" y="165" text-anchor="middle" font-family="sans-serif" font-size="10" fill="rgba(255,255,255,0.5)">6 LITRE</text>
+            <!-- Cap -->
+            <rect x="70" y="24" width="40" height="22" rx="8" fill="url(#pc4)"/>
+          </svg>
+        </div>
+        <div class="product-body">
+          <div class="product-name">MALY WATER 6 Litre</div>
+          <div class="product-sub">Large Format — Office & Events</div>
+          <div class="product-specs">
+            <span class="spec-tag">6 L</span>
+            <span class="spec-tag">PET Bottle</span>
+            <span class="spec-tag">4 pcs/carton</span>
+          </div>
+          <a class="btn btn-blue btn-sm" onclick="event.stopPropagation();openModal('6L')">View Details & Enquire</a>
+        </div>
+      </div>
+
+      <!-- 19L -->
+      <div class="product-card" onclick="openModal('19L')">
+        <div class="product-img" style="background:linear-gradient(160deg,#D8ECFA,#BDD9EE)">
+          <svg viewBox="0 0 200 300" width="140" height="250">
+            <defs>
+              <linearGradient id="pg5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C8E0F0"/><stop offset="50%" stop-color="#E8F4FF"/><stop offset="100%" stop-color="#B8D4E8"/></linearGradient>
+              <linearGradient id="pc5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0096C7"/><stop offset="100%" stop-color="#003D7A"/></linearGradient>
+            </defs>
+            <!-- Dispenser body -->
+            <rect x="35" y="50" width="130" height="230" rx="25" fill="url(#pg5)" filter="drop-shadow(0 12px 24px rgba(0,61,122,0.25))"/>
+            <!-- Label -->
+            <rect x="44" y="95" width="112" height="140" rx="6" fill="#003D7A"/>
+            <text x="100" y="143" text-anchor="middle" font-family="serif" font-size="18" font-weight="800" fill="#fff" letter-spacing="3">MALY</text>
+            <text x="100" y="162" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#90E0EF" letter-spacing="5">WATER</text>
+            <text x="100" y="185" text-anchor="middle" font-family="sans-serif" font-size="13" fill="rgba(255,255,255,0.45)">19 Litre</text>
+            <path d="M44,200 Q100,190 156,200 L156,235 L44,235 Z" fill="rgba(0,180,216,0.12)"/>
+            <!-- Neck -->
+            <rect x="78" y="22" width="44" height="34" rx="8" fill="url(#pg5)" opacity=".8"/>
+            <!-- Cap -->
+            <rect x="74" y="8" width="52" height="20" rx="8" fill="url(#pc5)"/>
+            <!-- Water level indicator -->
+            <rect x="156" y="110" width="5" height="90" rx="2.5" fill="rgba(0,180,216,0.2)"/>
+            <rect x="156" y="160" width="5" height="40" rx="2.5" fill="rgba(0,180,216,0.6)"/>
+          </svg>
+          <div class="product-badge">Office Choice</div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">MALY WATER 19 Litre</div>
+          <div class="product-sub">Dispenser Jar — Office & Commercial</div>
+          <div class="product-specs">
+            <span class="spec-tag">19 L</span>
+            <span class="spec-tag">PC Jar</span>
+            <span class="spec-tag">Refillable</span>
+          </div>
+          <a class="btn btn-blue btn-sm" onclick="event.stopPropagation();openModal('19L')">View Details & Enquire</a>
+        </div>
+      </div>
+
+      <!-- Private Label -->
+      <div class="product-card" onclick="openModal('private')">
+        <div class="product-img" style="background:linear-gradient(160deg,#1A2E4A,#003D7A)">
+          <div style="text-align:center;z-index:1;position:relative">
+            <div style="font-size:3rem;margin-bottom:.8rem">🏷️</div>
+            <div style="font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;margin-bottom:.3rem">YOUR BRAND</div>
+            <div style="font-size:.7rem;color:rgba(255,255,255,.5);letter-spacing:.12em;text-transform:uppercase">Private Label Water</div>
+            <div style="margin-top:1rem;display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap">
+              <span style="background:rgba(0,180,216,.2);color:#90E0EF;border:1px solid rgba(0,180,216,.3);font-size:.6rem;padding:.25rem .6rem;border-radius:50px;font-weight:600">Hotels</span>
+              <span style="background:rgba(0,180,216,.2);color:#90E0EF;border:1px solid rgba(0,180,216,.3);font-size:.6rem;padding:.25rem .6rem;border-radius:50px;font-weight:600">Airlines</span>
+              <span style="background:rgba(0,180,216,.2);color:#90E0EF;border:1px solid rgba(0,180,216,.3);font-size:.6rem;padding:.25rem .6rem;border-radius:50px;font-weight:600">Corporates</span>
+              <span style="background:rgba(0,180,216,.2);color:#90E0EF;border:1px solid rgba(0,180,216,.3);font-size:.6rem;padding:.25rem .6rem;border-radius:50px;font-weight:600">Events</span>
+            </div>
+          </div>
+          <div class="product-badge" style="background:linear-gradient(135deg,#F59E0B,#D97706)">Premium</div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Private Label Water</div>
+          <div class="product-sub">Customised Branding — Your Identity, Our Quality</div>
+          <div class="product-specs">
+            <span class="spec-tag">All Sizes</span>
+            <span class="spec-tag">Custom Label</span>
+            <span class="spec-tag">MOQ Applies</span>
+          </div>
+          <a class="btn btn-blue btn-sm" onclick="event.stopPropagation();openModal('private')">Get a Quote</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- QUALITY PROCESS -->
+<!-- ══════════════════════════════════════ -->
+<section id="quality" class="section process-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="eyebrow" style="color:var(--aqua-light)">Our Purification Process</p>
+      <h2 class="section-title white">7 Stages of Absolute Purity</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,.6);margin:1rem auto 0">Every drop of MALY WATER passes through a rigorous, internationally benchmarked purification process before it reaches you.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="step-num">1</div>
+        <h3>Source Intake</h3>
+        <p>Water sourced from protected underground reserves is brought into the facility under strict contamination-prevention protocols.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">2</div>
+        <h3>Sediment Filtration</h3>
+        <p>Multi-stage sediment filters remove particles, dirt, and suspended solids down to 1 micron.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">3</div>
+        <h3>Activated Carbon</h3>
+        <p>Carbon block filters eliminate chlorine, organic compounds, odours, and taste-affecting contaminants.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">4</div>
+        <h3>Reverse Osmosis</h3>
+        <p>High-pressure RO membranes remove dissolved salts, heavy metals, bacteria, and micro-pollutants at the molecular level.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">5</div>
+        <h3>UV Sterilisation</h3>
+        <p>Ultraviolet light destroys any remaining microbial organisms without adding any chemicals to the water.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">6</div>
+        <h3>Ozone Treatment</h3>
+        <p>Ozonation provides an additional layer of disinfection and prevents microbial regrowth in storage and distribution.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">7</div>
+        <h3>Mineral Balancing</h3>
+        <p>Essential minerals are reintroduced in precise, health-optimal ratios to ensure great taste and nutritional value.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">✓</div>
+        <h3>Lab Certification</h3>
+        <p>Every production batch is tested against 200+ parameters in our in-house laboratory before bottling is approved.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- CERTIFICATIONS -->
+<!-- ══════════════════════════════════════ -->
+<section class="section cert-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="eyebrow">Standards & Certifications</p>
+      <h2 class="section-title">Recognised by the Bodies<br>That Matter Most</h2>
+    </div>
+    <div class="cert-grid stagger">
+      <div class="cert-card">
+        <div class="cert-icon">🏆</div>
+        <h3>PSQCA Certified</h3>
+        <p>Pakistan Standards and Quality Control Authority certified, meeting all national drinking water quality standards.</p>
+        <span class="cert-badge">National Standard</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🌐</div>
+        <h3>ISO 9001:2015</h3>
+        <p>International Organisation for Standardisation quality management certification governing our entire production process.</p>
+        <span class="cert-badge">International</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🏥</div>
+        <h3>WHO Compliant</h3>
+        <p>Our water quality parameters align fully with World Health Organisation guidelines for safe drinking water.</p>
+        <span class="cert-badge">WHO Standards</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">☪️</div>
+        <h3>Halal Certified</h3>
+        <p>Certified Halal — ensuring our water is pure and permissible, with processes adhering to Islamic standards.</p>
+        <span class="cert-badge">Halal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- STATS -->
+<!-- ══════════════════════════════════════ -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="count"><span class="counter-stat" data-target="500">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Cities Served</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="count"><span class="counter-stat" data-target="1200">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Distribution Points</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="count"><span class="counter-stat" data-target="200">0</span><span class="unit">+</span></div>
+        <div class="stat-label">Quality Tests Per Batch</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="count"><span class="counter-stat" data-target="99">0</span><span class="unit">%</span></div>
+        <div class="stat-label">Customer Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- TESTIMONIALS -->
+<!-- ══════════════════════════════════════ -->
+<section class="section testi-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="eyebrow">What Our Partners Say</p>
+      <h2 class="section-title">Trusted Across Industries</h2>
+    </div>
+    <div class="testi-grid stagger">
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">MALY WATER has been our hotel's preferred water brand for over two years. The consistency in quality, timely delivery, and professional service make them an irreplaceable partner for us.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AK</div>
+          <div>
+            <div class="testi-name">Ahmed Khan</div>
+            <div class="testi-role">F&B Manager, Pearl Continental Hotel, Lahore</div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">As a regional distributor, MALY WATER gives us a product we can be proud to sell. The brand positioning, packaging quality, and wholesale terms are simply unmatched in the local market.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MR</div>
+          <div>
+            <div class="testi-name">Muhammad Rizwan</div>
+            <div class="testi-role">Regional Distributor, Rawalpindi</div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">We switched our entire office to MALY 19-litre dispensers and the feedback from our 200+ employees has been excellent. Clean, crisp taste and no more complaints about water quality.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SZ</div>
+          <div>
+            <div class="testi-name">Sara Zafar</div>
+            <div class="testi-role">Admin Director, Tech Firm, Karachi</div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- DISTRIBUTOR -->
+<!-- ══════════════════════════════════════ -->
+<section id="distributor" class="section dist-section">
+  <div class="container">
+    <div class="dist-content">
+      <div class="dist-text reveal-left">
+        <p class="eyebrow" style="color:var(--aqua-light)">Partnership Opportunities</p>
+        <h2 class="section-title">Become a MALY WATER<br>Distributor</h2>
+        <p>Join Pakistan's fastest-growing premium water distribution network. Whether you're an established FMCG distributor or a new entrepreneur, MALY WATER offers a compelling, profitable, and scalable business model.</p>
+        <div class="dist-benefits">
+          <div class="dist-benefit"><div class="dist-check">✓</div>Attractive and competitive wholesale margins</div>
+          <div class="dist-benefit"><div class="dist-check">✓</div>Exclusive territorial rights in your region</div>
+          <div class="dist-benefit"><div class="dist-check">✓</div>Marketing and branding support provided</div>
+          <div class="dist-benefit"><div class="dist-check">✓</div>Dedicated key account manager assigned</div>
+          <div class="dist-benefit"><div class="dist-check">✓</div>Flexible credit and payment arrangements</div>
+          <div class="dist-benefit"><div class="dist-check">✓</div>Access to full product range including private label</div>
+          <div class="dist-benefit"><div class="dist-check">✓</div>Regular training and business development support</div>
+        </div>
+        <a href="tel:+923001234567" class="btn btn-primary">Call Our Sales Team Now</a>
+      </div>
+      <div class="dist-form reveal-right">
+        <div class="form-title">🤝 Distributor Registration Form</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your full name"/>
+          </div>
+          <div class="form-group">
+            <label>Company Name</label>
+            <input type="text" placeholder="Business name"/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="+92 XXX XXXXXXX"/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="email@company.com"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>City / Region</label>
+          <select>
+            <option value="">Select your city...</option>
+            <option>Karachi</option>
+            <option>Lahore</option>
+            <option>Islamabad / Rawalpindi</option>
+            <option>Faisalabad</option>
+            <option>Multan</option>
+            <option>Peshawar</option>
+            <option>Quetta</option>
+            <option>Hyderabad</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Distribution Experience</label>
+          <select>
+            <option value="">Select...</option>
+            <option>FMCG Distribution (5+ years)</option>
+            <option>FMCG Distribution (1-5 years)</option>
+            <option>New to Distribution</option>
+            <option>Retailer / Supermarket</option>
+            <option>Hospitality / Hotel Supplier</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Additional Message</label>
+          <textarea rows="3" placeholder="Tell us about your business or ask any questions..."></textarea>
+        </div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitForm(this)">Submit Distributor Application →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SUSTAINABILITY -->
+<!-- ══════════════════════════════════════ -->
+<section id="sustainability" class="section sustain-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="eyebrow" style="color:#16A34A">Our Commitment to the Planet</p>
+      <h2 class="section-title">Purity for People,<br>Responsibility for the Planet</h2>
+      <p class="section-sub" style="margin:1rem auto 0">At MALY WATER, we believe a water company has a unique obligation to protect the very resource it sells. Our sustainability programme is built into every layer of our operations.</p>
+    </div>
+    <div class="sustain-grid stagger">
+      <div class="sustain-card">
+        <div class="sustain-icon">♻️</div>
+        <h3>Recyclable PET Packaging</h3>
+        <p>All MALY WATER bottles are manufactured from food-grade, 100% recyclable PET plastic. We actively promote and support the recyclable packaging ecosystem in Pakistan.</p>
+      </div>
+      <div class="sustain-card">
+        <div class="sustain-icon">💧</div>
+        <h3>Water Conservation</h3>
+        <p>Our production processes are designed to minimise water waste. Advanced closed-loop systems and wastewater recovery ensure we produce more with less, protecting Pakistan's water reserves.</p>
+      </div>
+      <div class="sustain-card">
+        <div class="sustain-icon">⚡</div>
+        <h3>Energy Efficiency</h3>
+        <p>We invest continuously in energy-efficient machinery, LED lighting, and optimised production scheduling to reduce our carbon footprint and lower operational emissions.</p>
+      </div>
+      <div class="sustain-card">
+        <div class="sustain-icon">🌱</div>
+        <h3>Source Protection</h3>
+        <p>Our water sources are protected through responsible intake limits, regular environmental assessments, and conservation-first policies that ensure long-term sustainability.</p>
+      </div>
+      <div class="sustain-card">
+        <div class="sustain-icon">🚚</div>
+        <h3>Optimised Logistics</h3>
+        <p>Route optimisation for our distribution fleet reduces fuel consumption and emissions. Our logistics partners are vetted for environmental responsibility and fuel efficiency.</p>
+      </div>
+      <div class="sustain-card">
+        <div class="sustain-icon">🌍</div>
+        <h3>Community Commitment</h3>
+        <p>MALY WATER supports clean water access initiatives in underserved communities across Pakistan — because everyone deserves the same quality of life our customers enjoy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- GALLERY -->
+<!-- ══════════════════════════════════════ -->
+<section id="gallery" class="section gallery-section">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:2rem">
+      <p class="eyebrow" style="color:var(--aqua-light)">Our World</p>
+      <h2 class="section-title white">Behind the Bottle</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="gallery-thumb g1">
+          <span style="font-size:4rem">🏭</span>
+          <div class="gallery-overlay"><span>Production Facility</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-thumb g2">
+          <span style="font-size:2.5rem">🔬</span>
+          <div class="gallery-overlay"><span>Quality Lab</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-thumb g3">
+          <span style="font-size:2.5rem">⚙️</span>
+          <div class="gallery-overlay"><span>Bottling Line</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-thumb g4">
+          <span style="font-size:2.5rem">📦</span>
+          <div class="gallery-overlay"><span>Warehouse & Logistics</span></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-thumb g5">
+          <span style="font-size:2.5rem">💧</span>
+          <div class="gallery-overlay"><span>Products Showcase</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- CONTACT -->
+<!-- ══════════════════════════════════════ -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p class="eyebrow">Get In Touch</p>
+        <h2 class="section-title">Let's Start a<br>Conversation</h2>
+        <p>Whether you're a distributor, hotel, restaurant, supermarket, institution, or an individual customer — our team is ready to serve you with the information, quotations, and support you need.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <div class="label">Head Office</div>
+              <div class="value">Maly Beverages (Pvt) Ltd</div>
+              <div class="sub">Pakistan</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <div class="label">Phone & WhatsApp</div>
+              <div class="value">+92 300 1234567</div>
+              <div class="sub">Mon–Sat, 9:00 AM – 6:00 PM PKT</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <div class="label">Email</div>
+              <div class="value">info@malywater.com.pk</div>
+              <div class="sub">sales@malywater.com.pk</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🏷️</div>
+            <div class="contact-item-text">
+              <div class="label">Business Hours</div>
+              <div class="value">Monday to Saturday</div>
+              <div class="sub">9:00 AM – 6:00 PM (PKT)</div>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://wa.me/923001234567" target="_blank" class="social-btn social-wa">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.139.566 4.14 1.547 5.875L0 24l6.29-1.518A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.804 9.804 0 01-5.025-1.374l-.362-.214-3.733.901.938-3.636-.238-.374A9.785 9.785 0 012.182 12C2.182 6.591 6.591 2.182 12 2.182c5.409 0 9.818 4.409 9.818 9.818 0 5.409-4.409 9.818-9.818 9.818z"/></svg>
+            WhatsApp
+          </a>
+          <a href="#" class="social-btn social-li">in LinkedIn</a>
+          <a href="#" class="social-btn social-fb">f Facebook</a>
+          <a href="#" class="social-btn social-ig">📷 Instagram</a>
+        </div>
+        <div class="map-wrap">
+          <div class="map-placeholder">
+            <div class="map-icon">🗺️</div>
+            <p>Maly Beverages (Pvt) Ltd — Pakistan</p>
+            <p style="margin-top:.3rem;font-size:.72rem">Interactive map will be embedded here</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="contact-form-wrap">
+          <h3>📩 Send Us a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Full name"/>
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+92 ..."/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com"/>
+          </div>
+          <div class="form-group">
+            <label>Subject / Enquiry Type</label>
+            <select style="background:#fff;border:1.5px solid rgba(0,61,122,.12);color:var(--text);width:100%;padding:.85rem 1rem;border-radius:.6rem;font-family:inherit;font-size:.9rem;outline:none">
+              <option value="">Select enquiry type...</option>
+              <option>Product Enquiry</option>
+              <option>Become a Distributor</option>
+              <option>Private Label / Custom Water</option>
+              <option>Bulk Order / Institutional Supply</option>
+              <option>General Question</option>
+              <option>Complaint / Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea rows="4" placeholder="Write your message here..." style="background:#fff;border:1.5px solid rgba(0,61,122,.12);color:var(--text);width:100%;padding:.85rem 1rem;border-radius:.6rem;font-family:inherit;font-size:.9rem;outline:none;resize:vertical"></textarea>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="submitForm(this)">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ -->
+<!-- FOOTER -->
+<!-- ══════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" style="margin-bottom:1.2rem;display:inline-flex">
+          <div class="nav-logo-icon">MW</div>
+          <div>
+            <span class="nav-logo-text">MALY WATER</span>
+            <span class="nav-logo-sub">Maly Beverages (Pvt) Ltd</span>
+          </div>
+        </a>
+        <p class="footer-desc">Pure by Nature, Trusted by Every Family. Pakistan's premium natural mineral and drinking water brand — committed to purity, quality, and the wellbeing of every household we serve.</p>
+        <div class="footer-certbadges">
+          <span class="fcert">PSQCA</span>
+          <span class="fcert">ISO 9001</span>
+          <span class="fcert">WHO</span>
+          <span class="fcert">Halal</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About MALY</a></li>
+          <li><a href="#products">Our Products</a></li>
+          <li><a href="#quality">Quality & Certifications</a></li>
+          <li><a href="#distributor">Become a Distributor</a></li>
+          <li><a href="#sustainability">Sustainability</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">250ml Bottle</a></li>
+          <li><a href="#products">500ml Bottle</a></li>
+          <li><a href="#products">1.5 Litre Bottle</a></li>
+          <li><a href="#products">6 Litre Bottle</a></li>
+          <li><a href="#products">19 Litre Dispenser</a></li>
+          <li><a href="#products">Private Label Water</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+923001234567">+92 300 1234567</a></li>
+          <li><a href="mailto:info@malywater.com.pk">info@malywater.com.pk</a></li>
+          <li><a href="mailto:sales@malywater.com.pk">sales@malywater.com.pk</a></li>
+          <li><a href="https://wa.me/923001234567">WhatsApp Us</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Maly Beverages (Private) Limited. All rights reserved. | Pakistan</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <h3 id="modalTitle">Product Details</h3>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script>
+// ── LOADER ──
+const bar = document.getElementById('loaderBar');
+const loader = document.getElementById('loader');
+let p = 0;
+const interval = setInterval(()=>{
+  p += Math.random()*18;
+  if(p>100){p=100;clearInterval(interval);setTimeout(()=>{loader.classList.add('done')},300);}
+  bar.style.width = p+'%';
+},80);
+
+// ── PARTICLE CANVAS ──
+const canvas = document.getElementById('particleCanvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+function resizeCanvas(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}
+resizeCanvas();
+window.addEventListener('resize',resizeCanvas);
+for(let i=0;i<60;i++){
+  particles.push({x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,r:Math.random()*3+1,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4-.2,alpha:Math.random()*.4+.1});
+}
+function animParticles(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particles.forEach(p=>{
+    p.x+=p.vx;p.y+=p.vy;
+    if(p.y<-10){p.y=canvas.height+10;p.x=Math.random()*canvas.width;}
+    if(p.x<-10)p.x=canvas.width+10;
+    if(p.x>canvas.width+10)p.x=-10;
+    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fillStyle=`rgba(0,180,216,${p.alpha})`;ctx.fill();
+  });
+  requestAnimationFrame(animParticles);
+}
+animParticles();
+
+// ── NAV SCROLL ──
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60);
+  // update active nav
+  const sections=['hero','about','products','quality','sustainability','gallery','contact'];
+  let current='hero';
+  sections.forEach(id=>{
+    const el=document.getElementById(id);
+    if(el&&window.scrollY>=el.offsetTop-120)current=id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+  });
+});
+
+// ── MOBILE MENU ──
+document.getElementById('mobileMenuBtn').onclick=()=>{
+  document.getElementById('mobileMenu').classList.add('open');
+  document.body.style.overflow='hidden';
+};
+document.getElementById('mobileClose').onclick=closeMobile;
+function closeMobile(){
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// ── INTERSECTION OBSERVER ──
+const revealObs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      revealObs.unobserve(e.target);
+    }
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.stagger').forEach(el=>revealObs.observe(el));
+
+// ── COUNTERS ──
+function animCounter(el,target,duration=1800){
+  let start=0,step=target/duration*16;
+  const timer=setInterval(()=>{
+    start+=step;
+    if(start>=target){start=target;clearInterval(timer);}
+    el.textContent=Math.floor(start).toLocaleString();
+  },16);
+}
+const counterObs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.counter,.counter-stat').forEach(c=>{
+        animCounter(c,parseInt(c.dataset.target));
+      });
+      counterObs.unobserve(e.target);
+    }
+  });
+},{threshold:.3});
+document.querySelectorAll('.hero-stats,.stats-grid').forEach(el=>counterObs.observe(el));
+
+// ── PRODUCT MODAL ──
+const products={
+  '250ml':{title:'MALY WATER 250ml — Slim Cup',desc:'The MALY 250ml is the perfect on-the-go hydration solution. Ideal for restaurants, airlines, events, conferences, and convenience retail. Its slim, ergonomic design fits easily in any bag or cup holder. Available in custom private label for events and hospitality clients.',specs:[['Volume','250 ml'],['Material','Food-Grade PET'],['Cap Type','Sports Snap Cap'],['Pcs/Carton','24 Bottles'],['Min. Order','1 Carton'],['Shelf Life','12 Months']]},
+  '500ml':{title:'MALY WATER 500ml — Classic',desc:'Our most popular format. The MALY 500ml is Pakistan\'s everyday hydration essential — found in supermarkets, petrol stations, offices, schools, and homes nationwide. Crystal-clear bottle with a premium label that reflects the brand\'s quality commitment.',specs:[['Volume','500 ml'],['Material','Food-Grade PET'],['Cap Type','Tamper-Evident Screw Cap'],['Pcs/Carton','24 Bottles'],['Min. Order','1 Carton'],['Shelf Life','12 Months']]},
+  '1.5L':{title:'MALY WATER 1.5 Litre — Family Size',desc:'The ideal family and dining table companion. The MALY 1.5-litre bottle is designed for home use, restaurants, and catering. Its balanced volume ensures everyone around the table stays hydrated through a full meal without requiring constant refills.',specs:[['Volume','1.5 Litres'],['Material','Food-Grade PET'],['Cap Type','Tamper-Evident Screw Cap'],['Pcs/Carton','12 Bottles'],['Min. Order','1 Carton'],['Shelf Life','12 Months']]},
+  '6L':{title:'MALY WATER 6 Litre — Large Format',desc:'Built for high-consumption settings — offices, gyms, catering companies, and large families. The 6-litre format offers excellent value per litre and reduces packaging waste compared to smaller formats. The ergonomic handle ensures comfortable pouring.',specs:[['Volume','6 Litres'],['Material','Food-Grade PET'],['Handle','Integrated Carry Handle'],['Pcs/Carton','4 Bottles'],['Min. Order','1 Carton'],['Shelf Life','12 Months']]},
+  '19L':{title:'MALY WATER 19 Litre — Dispenser Jar',desc:'The preferred choice for offices, factories, hospitals, and institutions across Pakistan. The 19-litre polycarbonate jar is durable, BPA-free, and designed for standard water dispenser machines. Available on a refill or direct purchase basis through our authorised dealers.',specs:[['Volume','19 Litres'],['Material','BPA-Free Polycarbonate'],['Cap Type','Standard Dispenser Cap'],['Min. Order','Contact Sales'],['Refill Service','Available'],['Shelf Life','12 Months']]},
+  'private':{title:'Custom Private Label Water',desc:'Elevate your brand with MALY WATER\'s private label programme. We produce and bottle water under your brand name and identity — ideal for hotels, airlines, corporate gifting, events, and export markets. Our design team handles label artwork, and we manage full production and logistics.',specs:[['Available Sizes','250ml, 500ml, 1L, 1.5L'],['Label','Full Custom Design'],['Min. Order Qty','As per size — contact us'],['Lead Time','2–3 Weeks (after artwork approval)'],['Halal','Certified'],['Quality','PSQCA & ISO 9001 Standard']]}
+};
+function openModal(id){
+  const p=products[id];if(!p)return;
+  document.getElementById('modalTitle').textContent=p.title;
+  let specs='<div class="modal-specs-grid">';
+  p.specs.forEach(s=>{specs+=`<div class="modal-spec"><div class="spec-label">${s[0]}</div><div class="spec-value">${s[1]}</div></div>`;});
+  specs+='</div>';
+  document.getElementById('modalBody').innerHTML=`<p>${p.desc}</p>${specs}<a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:.5rem" onclick="closeModal()">Send an Enquiry →</a>`;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(e){
+  if(!e||e.target===document.getElementById('modalOverlay')||e.currentTarget.classList.contains('modal-close')){
+    document.getElementById('modalOverlay').classList.remove('open');
+    document.body.style.overflow='';
+  }
+}
+
+// ── FORM SUBMIT ──
+function submitForm(btn){
+  const orig=btn.textContent;
+  btn.textContent='Submitting...';
+  btn.disabled=true;
+  setTimeout(()=>{
+    btn.textContent='✓ Submitted!';
+    btn.style.background='linear-gradient(135deg,#22C55E,#16A34A)';
+    showToast('✓ Thank you! Our team will contact you within 24 hours.');
+    setTimeout(()=>{btn.textContent=orig;btn.style.background='';btn.disabled=false;},4000);
+  },1500);
+}
+
+// ── TOAST ──
+function showToast(msg,dur=4000){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),dur);
+}
+
+// ── STAGGER DELAY ──
+document.querySelectorAll('.stagger').forEach(grid=>{
+  const obs2=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs2.unobserve(e.target);}});
+  },{threshold:.08});
+  obs2.observe(grid);
+});
+</script>
+
+</body>
+</html>
